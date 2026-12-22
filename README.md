@@ -2,7 +2,7 @@
 
 Hands-on PLC programming exercises using OpenPLC Editor, covering Ladder Logic fundamentals, NO/NC contacts, Boolean logic gates, conditional output control, multi-input combinational logic, simulation, and debugging. Focused on building practical skills in Industrial Automation and Control Systems.
 
-# PLC Ladder Logic Fundamentals & Combinational Logic
+
 
 ## Objective
 
@@ -46,17 +46,17 @@ During this phase, fundamental Boolean logic gates were implemented using differ
 *Ref 2: NOT, OR and NOR Logic Gates*\
 This screenshot shows the implementation of NOT, OR, and NOR gates using ladder logic programming.
 
-[NOT, OR and NOR Gates](images/02-not-or-nor.webp) ([image](images/02-not-or-nor.webp))
+([image](https://github.com/afnan-v-m/LOGIC-GATES-AND-EXPERIMENTS-LADDER-LOGIC-/blob/main/Screenshot%202026-12-22%20135009.png))
 
 *Ref 3: AND and NAND Logic Gates*\
 This screenshot demonstrates the implementation of AND and NAND gates using series and parallel contact arrangements.
 
-[AND and NAND Gates](images/03-and-nand.webp) ([image](images/03-and-nand.webp))
+ ([image](https://github.com/afnan-v-m/LOGIC-GATES-AND-EXPERIMENTS-LADDER-LOGIC-/blob/main/Screenshot%202026-12-22%20171616.png))
 
 *Ref 4: XOR and XNOR Logic Gates*\
 This screenshot shows the implementation of XOR and XNOR gates using combinations of Normally Open and Normally Closed contacts.
 
-[XOR and XNOR Gates](images/04-xor-xnor.webp) ([image](images/04-xor-xnor.webp))
+([image](https://github.com/afnan-v-m/LOGIC-GATES-AND-EXPERIMENTS-LADDER-LOGIC-/blob/main/Screenshot%202026-12-22%20170141.png))
 
 ### 3. Experiment 1 - Multiple Output Control with Override Logic
 
@@ -65,12 +65,12 @@ In this experiment, a ladder logic program was developed using three input conta
 *Ref 5: Experiment 1 - Problem Statement*\
 This image describes the required input and output conditions for the multiple output control experiment.
 
-[Experiment 1 Problem Statement](images/05-experiment-1-task.webp) ([image](images/05-experiment-1-task.webp))
+([image](https://github.com/afnan-v-m/LOGIC-GATES-AND-EXPERIMENTS-LADDER-LOGIC-/blob/main/Screenshot%202026-12-22%20140654.png))
 
 *Ref 6: Experiment 1 - Ladder Logic Implementation*\
 This screenshot shows the developed ladder logic program using series and parallel branches to achieve conditional output control and override functionality.
 
-[Experiment 1 Ladder Logic](images/06-experiment-1-logic.webp) ([image](images/06-experiment-1-logic.webp))
+ ([image](https://github.com/afnan-v-m/LOGIC-GATES-AND-EXPERIMENTS-LADDER-LOGIC-/blob/main/Screenshot%202026-12-22%20141110.png))
 
 ### 4. Experiment 2 - Conditional Output Switching
 
@@ -79,12 +79,12 @@ In this experiment, a PLC program was developed to control three output coils ba
 *Ref 7: Experiment 2 - Problem Statement*\
 This image illustrates the required input combinations and corresponding output switching conditions.
 
-[Experiment 2 Problem Statement](images/07-experiment-2-task.webp) ([image](images/07-experiment-2-task.webp))
+([image](https://github.com/afnan-v-m/LOGIC-GATES-AND-EXPERIMENTS-LADDER-LOGIC-/blob/main/Screenshot%202026-12-22%20143833.png))
 
 *Ref 8: Experiment 2 - Ladder Logic Implementation*\
 This screenshot demonstrates the implementation and simulation of conditional output switching using Normally Open and Normally Closed contacts.
 
-[Experiment 2 Ladder Logic](images/08-experiment-2-logic.webp) ([image](images/08-experiment-2-logic.webp))
+ ([image](https://github.com/afnan-v-m/LOGIC-GATES-AND-EXPERIMENTS-LADDER-LOGIC-/blob/main/Screenshot%202026-12-22%20144607.png))
 
 ### 5. Experiment 3 - Multi-Input Combinational Logic
 
@@ -99,17 +99,17 @@ Multiple series and parallel contact combinations were implemented to achieve th
 *Ref 9: Experiment 3 - Problem Statement*\
 This image describes the required output conditions based on different combinations of four input contacts.
 
-[Experiment 3 Problem Statement](images/09-experiment-3-task.webp) ([image](images/09-experiment-3-task.webp))
+([image](https://github.com/afnan-v-m/LOGIC-GATES-AND-EXPERIMENTS-LADDER-LOGIC-/blob/main/Screenshot%202026-12-22%20163848.png))
 
 *Ref 10: Experiment 3 - Single Input Detection*\
 This screenshot shows the ladder logic implementation using four parallel branches to detect exactly one active input.
 
-[Single Input Detection](images/10-experiment-3-single-input.webp) ([image](images/10-experiment-3-single-input.webp))
+([image](https://github.com/afnan-v-m/LOGIC-GATES-AND-EXPERIMENTS-LADDER-LOGIC-/blob/main/Screenshot%202026-12-22%20163859.png))
 
 *Ref 11: Experiment 3 - Multiple Input Detection*\
 This screenshot shows the implementation of six parallel branches for detecting exactly two active inputs and four series contacts for detecting all four active inputs.
 
-[Multiple Input Detection](images/11-experiment-3-multiple-inputs.webp) ([image](images/11-experiment-3-multiple-inputs.webp))
+([image](https://github.com/afnan-v-m/LOGIC-GATES-AND-EXPERIMENTS-LADDER-LOGIC-/blob/main/Screenshot%202026-12-22%20163928.png))
 
 ## Outcome
 
