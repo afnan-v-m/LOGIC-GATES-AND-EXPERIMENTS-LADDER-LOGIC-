@@ -37,7 +37,7 @@ In this initial phase, basic ladder logic circuits were developed using Normally
 *Ref 1: NO and NC Contact Operations*\
 This screenshot shows the implementation of Normally Open and Normally Closed contacts controlling multiple parallel output coils.
 
-[Contact and Coil Operations](images/01-contacts-coils.webp) ([image](https://github.com/afnan-v-m/LOGIC-GATES-AND-EXPERIMENTS-LADDER-LOGIC-/blob/main/Screenshot%202026-12-22%20120559.png))
+ ([image](https://github.com/afnan-v-m/LOGIC-GATES-AND-EXPERIMENTS-LADDER-LOGIC-/blob/main/Screenshot%202026-12-22%20120559.png))
 
 ### 2. Implementation of Boolean Logic Gates
 
